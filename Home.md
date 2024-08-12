@@ -20,12 +20,9 @@ curl -X POST http://hookscheduler.casply.com/api/create-job \
   "headers": {
     "Authorization": "Bearer your-access-token",
     "Content-Type": "application/json"
-  "schedule": [
-    {
-      "cron": "О ****", // Example: every hour
-      "timezone": "America/New_York"
-    }
-  ],
+  },
+  "timezone": "America/New_York",
+  "schedule": [ "О ****" ], // Example: every hour
 }'
 ```
 
