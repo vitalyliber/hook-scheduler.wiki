@@ -21,7 +21,14 @@ curl -X POST http://hookscheduler.casply.com/api/tasks \
     "Content-Type": "application/json"
   },
   "timezone": "America/New_York",
-  "schedule": [ "О ****" ], // Example: every hour
+  "schedule": [ 
+    {
+      cron: "О ****",
+      data: {
+       "key": "value"
+      }
+    }
+  ], // Example: every hour
 }'
 ```
 
