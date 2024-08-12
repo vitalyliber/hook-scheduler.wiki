@@ -1,4 +1,4 @@
-**HookScheduler** is a powerful tool for scheduling and automating web hook calls based on a defined timetable. 
+**HookScheduler** is a powerful tool for scheduling and automating webhook calls based on a defined timetable. 
 
 With its user-friendly interface, you can easily set up recurring tasks, ensuring reliable communication between your applications and services with minimal effort.
 
@@ -34,3 +34,11 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 -H "Authorization: Bearer <your-api-token>" \
 -H "Content-Type: application/json"
 ```
+
+## UI
+
+### New task
+<img width="1237" alt="Screenshot 2024-08-12 at 11 03 46" src="https://github.com/user-attachments/assets/4a94464c-7449-40c7-8804-ff0fefc675ae">
+
+### Tasks list
+<img width="1418" alt="Screenshot 2024-08-12 at 11 06 26" src="https://github.com/user-attachments/assets/e1542161-0750-4253-a231-57459972997a">
