@@ -5,11 +5,11 @@ With its user-friendly interface, you can easily set up recurring tasks, ensurin
 ## Schedule a request with a custom payload at a specific time.
 
 ```bash
-curl -X POST http://hookscheduler.casply.com/api/create-job \
+curl -X POST http://hookscheduler.casply.com/api/tasks \
 -H "Authorization: Bearer <your-api-token>" \
 -H "Content-Type: application/json" \
 -d '{
-  "name": "My Webhook Job",
+  "name": "user-id-1-tasks",
   "type": "HTTP",
   "url": "https://your-website.com/api/webhook-url",
   "method": "POST",
@@ -25,3 +25,10 @@ curl -X POST http://hookscheduler.casply.com/api/create-job \
 }'
 ```
 
+## Clean a schedule for the specific name.
+
+```
+curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
+-H "Authorization: Bearer <your-api-token>" \
+-H "Content-Type: application/json"
+```
