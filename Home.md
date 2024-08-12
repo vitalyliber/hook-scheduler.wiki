@@ -2,7 +2,6 @@
 
 With its user-friendly interface, you can easily set up recurring tasks, ensuring reliable communication between your applications and services with minimal effort.
 
-
 ## Schedule a request with a custom payload at a specific time.
 
 ```bash
