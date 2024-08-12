@@ -25,6 +25,8 @@ curl -X POST http://hookscheduler.casply.com/api/tasks \
 }'
 ```
 
+You can update the schedule using the same task name.
+
 ## Clean a schedule for the specific name.
 
 ```
