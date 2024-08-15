@@ -77,3 +77,14 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 
 The composition task name will be the "{app_id}_${task_name}".
 
+## API for the frontend client.
+
+The client uses the [Auf](https://auf.casply.com) authorization app.
+
+Headers:
+
+```js
+{
+ "Authorization: Bearer <auf-api-token>"
+}
+```
