@@ -52,7 +52,7 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 ## Database
 
 ### Apps Table
-```json
+```js
 {
   name: string,
   created_at: Time,
@@ -61,7 +61,7 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 ```
 
 ### Tasks Table
-```json
+```js
 {
   name: string,
   url: string,
