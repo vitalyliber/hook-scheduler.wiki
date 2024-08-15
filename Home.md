@@ -94,6 +94,8 @@ Headers:
 ```js
 // POST
 
+// /api/apps
+
 {
   name: String,
 }
@@ -103,6 +105,8 @@ Headers:
 
 ```js
 // GET
+
+// /api/apps/app_id/token
 
 {
   token: String,
