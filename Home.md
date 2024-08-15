@@ -75,4 +75,5 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 }
 ```
 
-## 
+The composition task name will be the "{app_id}_${task_name}".
+
