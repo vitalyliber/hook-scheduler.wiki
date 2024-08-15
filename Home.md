@@ -10,7 +10,6 @@ curl -X POST http://hookscheduler.casply.com/api/tasks \
 -H "Content-Type: application/json" \
 -d '{
   "name": "user-id-1-tasks",
-  "type": "HTTP",
   "url": "https://your-website.com/api/webhook-url",
   "method": "POST",
   "data": {
@@ -49,3 +48,31 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 
 ### Tasks list
 <img width="1418" alt="Screenshot 2024-08-12 at 11 06 26" src="https://github.com/user-attachments/assets/e1542161-0750-4253-a231-57459972997a">
+
+## Database
+
+### Apps Table
+```json
+{
+  name: string,
+  created_at: Time,
+  updated_at: Time
+}
+```
+
+### Tasks Table
+```json
+{
+  name: string,
+  url: string,
+  method: string,
+  data: JSONB,
+  headers: JSONB,
+  timezone: string,
+  schedule: JSONB, // default: []
+  created_at: Time,
+  updated_at: Time
+}
+```
+
+## 
