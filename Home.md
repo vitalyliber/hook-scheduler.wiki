@@ -117,6 +117,8 @@ Headers:
 }
 ```
 
+Generate a token on the flight using JWT.
+
 ### List of Apps.
 
 ```js
