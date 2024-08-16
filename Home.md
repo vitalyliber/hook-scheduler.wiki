@@ -55,6 +55,7 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 ```js
 {
   name: string,
+  user_id: BigInt,
   created_at: Time,
   updated_at: Time
 }
@@ -63,6 +64,7 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
 ### Tasks Table
 ```js
 {
+  app_id: BigInt,
   name: string,
   url: string,
   method: string,
@@ -74,6 +76,8 @@ curl -X DELETE http://hookscheduler.casply.com/api/tasks/{TASK_NAME} \
   updated_at: Time
 }
 ```
+
+Unique constraint: app_id + task name
 
 The composition task name will be the "{app_id}_${task_name}".
 
@@ -119,6 +123,8 @@ Headers:
 // GET
 
 // /api/apps
+
+// All fields from the **Apps table**
 ```
 
 ### List of scheduled tasks.
@@ -127,6 +133,8 @@ Headers:
 // GET
 
 // /api/tasks/app_id
+
+// All fields from the **tasks table**
 ```
 
 ### Run the scheduled task right now.
